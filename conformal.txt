@@ -1,0 +1,1 @@
+64 comparisons, max scaled error 2.4521247367015766e-12 min half-factor negative-control error 0.49999999999012645

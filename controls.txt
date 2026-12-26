@@ -1,0 +1,4 @@
+rejected large_sector_factor
+rejected reversed_real
+rejected zero_high_coefficient
+rejected missing_reflection
